@@ -1,0 +1,54 @@
+# Categories
+
+This is the category list for the BerryStore catalog. Each app in [`bars/`](bars/) is filed under one category on this page.
+
+None of these apps will work unless you have the bb10roots autoload. That requirement applies to every category, and to the store client.
+
+When an app is published, add a row under its category:
+
+| App | Package | BAR file |
+| --- | --- | --- |
+| App name | `com.example.app` | `bars/App.bar` |
+
+## Store
+
+The store client is `BerryStore.bar` at the root of this repository.
+
+| App | Package | BAR file |
+| --- | --- | --- |
+| BerryStore | `com.sw7ft.berrystore` | `BerryStore.bar` |
+
+## Utilities
+
+System tools, shortcuts, and device utilities.
+
+| App | Package | BAR file |
+| --- | --- | --- |
+
+## Communication
+
+Messaging, phone, and network apps.
+
+| App | Package | BAR file |
+| --- | --- | --- |
+
+## Media
+
+Camera, audio, and video apps.
+
+| App | Package | BAR file |
+| --- | --- | --- |
+
+## Productivity
+
+Notes, tasks, and documents.
+
+| App | Package | BAR file |
+| --- | --- | --- |
+
+## Games
+
+Games.
+
+| App | Package | BAR file |
+| --- | --- | --- |

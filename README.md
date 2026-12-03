@@ -25,7 +25,7 @@ Apps in `bars/` are filed by category in [CATEGORIES.md](CATEGORIES.md). Each ap
 
 ## Distribution
 
-- **Store client:** install `BerryStore.bar` from this repo — built from **SampleStore** (product name **SW7FT Store**) (`com.sw7ft.samplestore`, devMode **1.3.68** (display name **SW7FT Store**)). GitHub API catalog + **sw7ft/berrystore** bars (VNC, Browser).
+- **Store client:** install `BerryStore.bar` from this repo — built from **SampleStore** (product name **SW7FT Store**) (`com.sw7ft.samplestore`, devMode **1.3.69** — catalog from , bars from . Display name **Berry Store**.**
 - **Catalog:** `https://raw.githubusercontent.com/sw7ft/berrystore/main/apps.json`
 - **BAR downloads:** `https://raw.githubusercontent.com/sw7ft/berrystore/main/bars/`
 - **Requires:** bb10roots autoload on the device.

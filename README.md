@@ -22,3 +22,20 @@ Every package published here is for a BlackBerry 10 device that already has that
 ## Categories
 
 Apps in `bars/` are filed by category in [CATEGORIES.md](CATEGORIES.md). Each app is listed once, under one category, with its package id and BAR file name.
+
+## Distribution
+
+- **Store client:** install `BerryStore.bar` from this repo (`com.sw7ft.berrystore`, devMode).
+- **Catalog:** `https://raw.githubusercontent.com/sw7ft/berrystore/main/apps.json`
+- **BAR downloads:** `https://raw.githubusercontent.com/sw7ft/berrystore/main/bars/`
+- **Requires:** bb10roots autoload on the device.
+- **Berry Browser** BAR is ~60 MB; install over Wi‑Fi when possible.
+- **Legacy HTTP mirror:** copy `mirror/http-apps.json` to `http://berrystore.sw7ft.com/berrystore/apps.json` and serve `bars/` from the same tree (optional; public mirror is still on the Feb 2026 catalog until updated).
+
+### Catalog apps (main)
+
+| App | Package | BAR |
+| --- | --- | --- |
+| Berry VNC | `com.sw7ft.berryvnc` | `bars/BerryVNC.bar` |
+| Berry Browser | `com.sw7ft.BerryShellV3` | `bars/BerryBrowserV3-3.0.2-build114.bar` (from [chromium-for-bb10](https://github.com/sw7ft/chromium-for-bb10)) |
+

@@ -24,6 +24,7 @@ System tools, shortcuts, and device utilities.
 
 | App | Package | BAR file |
 | --- | --- | --- |
+| Berry VNC | `com.sw7ft.berryvnc` | `bars/BerryVNC.bar` |
 
 ## Communication
 
@@ -45,6 +46,7 @@ Notes, tasks, and documents.
 
 | App | Package | BAR file |
 | --- | --- | --- |
+| Berry Browser | `com.sw7ft.BerryShellV3` | `bars/BerryBrowserV3-3.0.2-build114.bar` |
 
 ## Games
 

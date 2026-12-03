@@ -14,9 +14,10 @@ Every package published here is for a BlackBerry 10 device that already has that
 | --- | --- |
 | [`BerryStore.bar`](BerryStore.bar) | The BerryStore client, package `com.sw7ft.berrystore`, version 1.0.0.1. |
 | [`bars/`](bars/) | BAR packages offered by the store. |
+| [`apps.json`](apps.json) | Machine-readable catalog for the BerryStore client (raw GitHub URL). |
 | [`CATEGORIES.md`](CATEGORIES.md) | The category list for those packages. |
 
-`bars/` is ready and empty. The apps will be added there. The store client is already included as `BerryStore.bar`.
+`bars/` holds published BAR packages. The client loads `apps.json` from `https://raw.githubusercontent.com/sw7ft/berrystore/main/apps.json` and downloads from `bars/` on GitHub. The apps will be added there. The store client is already included as `BerryStore.bar`.
 
 ## Categories
 

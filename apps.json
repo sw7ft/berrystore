@@ -1,0 +1,26 @@
+{
+  "storeVersion": "1.0.0.2",
+  "repoBase": "https://raw.githubusercontent.com/sw7ft/berrystore/main/bars/",
+  "apps": [
+    {
+      "id": "com.sw7ft.berryvnc",
+      "name": "Berry VNC",
+      "version": "1.0.38",
+      "description": "VNC client for BlackBerry 10: touch, cursor, saved connections.",
+      "author": "SW7FT",
+      "barFile": "BerryVNC.bar",
+      "sizeBytes": 55846,
+      "icon": "remote"
+    },
+    {
+      "id": "com.sw7ft.BerryShellV3",
+      "name": "Berry Browser",
+      "version": "3.0.2.114",
+      "description": "Chromium content_shell browser for BB10 (from chromium-for-bb10).",
+      "author": "SW7FT",
+      "barFile": "BerryBrowserV3-3.0.2-build114.bar",
+      "sizeBytes": 63060944,
+      "icon": "browser"
+    }
+  ]
+}

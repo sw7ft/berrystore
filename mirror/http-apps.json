@@ -21,6 +21,15 @@
       "barFile": "BerryBrowserV3-3.0.2-build114.bar",
       "sizeBytes": 63060944,
       "icon": "browser"
+    },
+    {
+      "id": "com.sw7ft.qnxdesktop",
+      "name": "QNX Desktop",
+      "version": "1.0.0.5",
+      "description": "Windows 98 style desk. Serves the phone files on the LAN while the app is open.",
+      "author": "SW7FT",
+      "barFile": "QnxDesktop.bar",
+      "sizeBytes": 13267552
     }
   ]
 }

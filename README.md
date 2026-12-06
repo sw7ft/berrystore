@@ -38,4 +38,5 @@ Apps in `bars/` are filed by category in [CATEGORIES.md](CATEGORIES.md). Each ap
 | --- | --- | --- |
 | Berry VNC | `com.sw7ft.berryvnc` | `bars/BerryVNC.bar` |
 | Berry Browser | `com.sw7ft.BerryShellV3` | `bars/BerryBrowserV3-3.0.2-build114.bar` (from [chromium-for-bb10](https://github.com/sw7ft/chromium-for-bb10)) |
+| QNX Desktop | `com.sw7ft.qnxdesktop` | `bars/QnxDesktop.bar` |
 

@@ -35,13 +35,13 @@
       "category": "Tools"
     },
     {
-      "id": "com.sw7ft.berryrdp",
-      "name": "Remote Desktop 2",
-      "version": "2.0.0.3",
-      "description": "RDP client for BlackBerry 10.",
+      "id": "com.sw7ft.remotedesktop",
+      "name": "Remote Desktop",
+      "version": "3.0.0.1",
+      "description": "Remote Desktop client with the current FreeRDP host, TLS 1.2, sound, and the full connection UI.",
       "author": "SW7FT",
       "barFile": "BerryRDP.bar",
-      "sizeBytes": 3087913,
+      "sizeBytes": 6029734,
       "category": "Tools"
     },
     {

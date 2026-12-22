@@ -40,7 +40,7 @@ Apps in `bars/` are filed by category in [CATEGORIES.md](CATEGORIES.md). Each ap
 | Berry VNC | `com.sw7ft.berryvnc` | `bars/BerryVNC.bar` |
 | Berry Browser | `com.sw7ft.BerryShellV3` | `bars/BerryBrowserV3-3.0.2-build114.bar` |
 | QNX Desktop | `com.sw7ft.qnxdesktop` | `bars/QnxDesktop.bar` |
-| Remote Desktop 2 | `com.sw7ft.berryrdp` | `bars/BerryRDP.bar` |
+| Remote Desktop | `com.sw7ft.remotedesktop` | `bars/BerryRDP.bar` |
 | Code | `com.sw7ft.berryedit` | `bars/BerryEdit.bar` |
 | Yoto | `com.sw7ft.yotoreader` | `bars/YotoReader.bar` |
 | OpenPort | `com.sw7ft.openport` | `bars/OpenPort.bar` |

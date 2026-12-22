@@ -25,7 +25,7 @@ System tools, shortcuts, and device utilities.
 | App | Package | BAR file |
 | --- | --- | --- |
 | Berry VNC | `com.sw7ft.berryvnc` | `bars/BerryVNC.bar` |
-| Remote Desktop 2 | `com.sw7ft.berryrdp` | `bars/BerryRDP.bar` |
+| Remote Desktop | `com.sw7ft.remotedesktop` | `bars/BerryRDP.bar` |
 | OpenPort | `com.sw7ft.openport` | `bars/OpenPort.bar` |
 | QNX Desktop | `com.sw7ft.qnxdesktop` | `bars/QnxDesktop.bar` |
 | Berry Store | `com.sw7ft.samplestore` | `bars/BerryStore.bar` |

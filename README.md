@@ -42,6 +42,7 @@ Apps in `bars/` are filed by category in [CATEGORIES.md](CATEGORIES.md). Each ap
 | QNX Desktop | `com.sw7ft.qnxdesktop` | `bars/QnxDesktop.bar` |
 | Remote Desktop | `com.sw7ft.remotedesktop` | `bars/BerryRDP.bar` |
 | Code | `com.sw7ft.berryedit` | `bars/BerryEdit.bar` |
+| GitHub | `com.sw7ft.github` | `bars/GitHub.bar` |
 | Yoto | `com.sw7ft.yotoreader` | `bars/YotoReader.bar` |
 | OpenPort | `com.sw7ft.openport` | `bars/OpenPort.bar` |
 

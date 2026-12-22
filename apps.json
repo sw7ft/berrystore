@@ -75,6 +75,16 @@
       "category": "Tools"
     },
     {
+      "id": "com.sw7ft.github",
+      "name": "GitHub",
+      "version": "1.0.16.1",
+      "description": "GitHub client for repositories, source, issues, and pull requests.",
+      "author": "SW7FT",
+      "barFile": "GitHub.bar",
+      "sizeBytes": 1599396,
+      "category": "Productivity"
+    },
+    {
       "id": "com.sw7ft.samplestore",
       "name": "Berry Store",
       "version": "1.3.71.372",

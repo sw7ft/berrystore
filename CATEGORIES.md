@@ -53,6 +53,7 @@ Notes, tasks, and documents.
 | --- | --- | --- |
 | Berry Browser | `com.sw7ft.BerryShellV3` | `bars/BerryBrowserV3-3.0.2-build114.bar` |
 | Code | `com.sw7ft.berryedit` | `bars/BerryEdit.bar` |
+| GitHub | `com.sw7ft.github` | `bars/GitHub.bar` |
 
 ## Games
 

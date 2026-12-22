@@ -27,11 +27,11 @@
     {
       "id": "com.sw7ft.qnxdesktop",
       "name": "QNX Desktop",
-      "version": "1.0.0.5",
+      "version": "1.0.0.6",
       "description": "Windows 98 style desk. Serves the phone files on the LAN while the app is open.",
       "author": "SW7FT",
       "barFile": "QnxDesktop.bar",
-      "sizeBytes": 13267552,
+      "sizeBytes": 13257272,
       "category": "Tools"
     },
     {
@@ -57,11 +57,11 @@
     {
       "id": "com.sw7ft.yotoreader",
       "name": "Yoto",
-      "version": "1.5.5.16",
+      "version": "1.5.5.17",
       "description": "Play and save Yoto cards. Tap a card, then Play or Save.",
       "author": "SW7FT",
       "barFile": "YotoReader.bar",
-      "sizeBytes": 10746146,
+      "sizeBytes": 10746714,
       "category": "Media"
     },
     {

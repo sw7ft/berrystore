@@ -17,7 +17,7 @@ Every package published here is for a BlackBerry 10 device that already has that
 | [`apps.json`](apps.json) | Machine-readable catalog for the BerryStore client (raw GitHub URL). |
 | [`CATEGORIES.md`](CATEGORIES.md) | The category list for those packages. |
 
-`bars/` holds published BAR packages. The client loads `apps.json` from `https://raw.githubusercontent.com/sw7ft/berrystore/main/apps.json` and downloads every bar from `bars/` in this repository. The apps will be added there. The store client is already included as `BerryStore.bar`.
+`bars/` holds published BAR packages. The client loads `apps.json` from `https://raw.githubusercontent.com/sw7ft/berrystore/main/apps.json` and downloads bars from this repository. The store client on the shelf is `bars/BerryStore.bar`.
 
 ## Categories
 
@@ -25,11 +25,12 @@ Apps in `bars/` are filed by category in [CATEGORIES.md](CATEGORIES.md). Each ap
 
 ## Distribution
 
-- **Store client:** install `BerryStore.bar` from this repo — built from **SampleStore** (product name **SW7FT Store**) (`com.sw7ft.samplestore`, devMode **1.3.69** — catalog from , bars from . Display name **Berry Store**.**
+- **Store client:** install `bars/BerryStore.bar` from this repo. Package `com.sw7ft.samplestore`, version **1.3.72.373**. Display name **Berry Store**.
 - **Catalog:** `https://raw.githubusercontent.com/sw7ft/berrystore/main/apps.json`
 - **BAR downloads:** `https://raw.githubusercontent.com/sw7ft/berrystore/main/bars/`
 - **Requires:** bb10roots autoload on the device.
-- **Berry Browser** BAR is ~60 MB; install over Wi‑Fi when possible.
+- **Berry Browser** BAR is ~60 MB; install over Wi-Fi when possible.
+- **AI Voice** BAR is 316356616 bytes. GitHub rejects a git file over 100 MB, so that bar is the release asset `AIVoice.bar` on tag `aivoice-1.2.1.7` in this same repository. Store 1.3.72 downloads that release. The bar carries SmolLM2, Vosk, Pico, llama, and curl, so the app runs on the phone with no BerryCore install.
 - **Legacy HTTP mirror:** copy `mirror/http-apps.json` to `http://berrystore.sw7ft.com/berrystore/apps.json` and serve `bars/` from the same tree (optional; public mirror is still on the Feb 2026 catalog until updated).
 
 ### Catalog apps (main)
@@ -45,6 +46,16 @@ Apps in `bars/` are filed by category in [CATEGORIES.md](CATEGORIES.md). Each ap
 | GitHub | `com.sw7ft.github` | `bars/GitHub.bar` |
 | Yoto | `com.sw7ft.yotoreader` | `bars/YotoReader.bar` |
 | OpenPort | `com.sw7ft.openport` | `bars/OpenPort.bar` |
+| Sound Meter | `com.sw7ft.soundmeter` | `bars/SoundMeter.bar` |
+| Radio | `com.sw7ft.radio` | `bars/Radio.bar` |
+| Motion | `com.sw7ft.motion` | `bars/Motion.bar` |
+| Field | `com.sw7ft.field` | `bars/Field.bar` |
+| Ruler | `com.sw7ft.ruler` | `bars/Ruler.bar` |
+| Gold Vault | `com.sw7ft.goldvault` | `bars/GoldVault.bar` |
+| Studio | `com.sw7ft.studio` | `bars/Studio.bar` |
+| Comms | `com.sw7ft.comms` | `bars/Comms.bar` |
+| AI Voice | `com.sw7ft.berryai2` | release `aivoice-1.2.1.7` / `AIVoice.bar` |
+| Rocket.Chat | `com.sw7ft.berryrocket` | `bars/BerryRocket.bar` |
 
-Every shelf bar is downloaded from `bars/` in this repository. If a bar is not in `bars/`, the store does not offer it.
+Every shelf bar comes from this repository. Bars under 100 MB are in `bars/`. AI Voice is the release asset in this repository because the bar is larger than GitHub allows in `bars/`. If a bar is not in this repository, the store does not offer it.
 

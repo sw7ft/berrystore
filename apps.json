@@ -85,13 +85,113 @@
       "category": "Productivity"
     },
     {
+      "id": "com.sw7ft.soundmeter",
+      "name": "Sound Meter",
+      "version": "1.0.0.2",
+      "description": "Live microphone level in dB relative to full scale.",
+      "author": "SW7FT",
+      "barFile": "SoundMeter.bar",
+      "sizeBytes": 17491,
+      "category": "Tools"
+    },
+    {
+      "id": "com.sw7ft.radio",
+      "name": "Radio",
+      "version": "1.0.0.1",
+      "description": "Compass, magnetic field, and cellular, Wi-Fi, and Bluetooth levels.",
+      "author": "SW7FT",
+      "barFile": "Radio.bar",
+      "sizeBytes": 29649,
+      "category": "Tools"
+    },
+    {
+      "id": "com.sw7ft.motion",
+      "name": "Motion",
+      "version": "1.0.0.1",
+      "description": "Gravity direction and gyroscope turn rate.",
+      "author": "SW7FT",
+      "barFile": "Motion.bar",
+      "sizeBytes": 19270,
+      "category": "Tools"
+    },
+    {
+      "id": "com.sw7ft.field",
+      "name": "Field",
+      "version": "1.0.0.1",
+      "description": "Trail grade, step count, level, and satellite position.",
+      "author": "SW7FT",
+      "barFile": "Field.bar",
+      "sizeBytes": 23606,
+      "category": "Tools"
+    },
+    {
+      "id": "com.sw7ft.ruler",
+      "name": "Ruler",
+      "version": "1.0.0.1",
+      "description": "True-size screen ruler. Four inches is the glass plus a remainder.",
+      "author": "SW7FT",
+      "barFile": "Ruler.bar",
+      "sizeBytes": 16780,
+      "category": "Tools"
+    },
+    {
+      "id": "com.sw7ft.goldvault",
+      "name": "Gold Vault",
+      "version": "1.0.0.1",
+      "description": "Gold and silver holdings priced per troy ounce and per gram.",
+      "author": "SW7FT",
+      "barFile": "GoldVault.bar",
+      "sizeBytes": 24267,
+      "category": "Tools"
+    },
+    {
+      "id": "com.sw7ft.studio",
+      "name": "Studio",
+      "version": "1.0.0.1",
+      "description": "Record the 3.5 mm headset, then mix a tone and EQ out the jack.",
+      "author": "SW7FT",
+      "barFile": "Studio.bar",
+      "sizeBytes": 22554,
+      "category": "Media"
+    },
+    {
+      "id": "com.sw7ft.comms",
+      "name": "Comms",
+      "version": "1.0.0.1",
+      "description": "Point to point chat over Wi-Fi, Wi-Fi Direct, and Bluetooth.",
+      "author": "SW7FT",
+      "barFile": "Comms.bar",
+      "sizeBytes": 36685,
+      "category": "Tools"
+    },
+    {
+      "id": "com.sw7ft.berryai2",
+      "name": "AI Voice",
+      "version": "1.2.1.7",
+      "description": "Talk to the model on this phone. Hold the mic, and the answer is spoken back. The bar carries the model, speech, and voice.",
+      "author": "SW7FT",
+      "barFile": "AIVoice.bar",
+      "sizeBytes": 316356616,
+      "category": "Tools"
+    },
+    {
+      "id": "com.sw7ft.berryrocket",
+      "name": "Rocket.Chat",
+      "version": "2.1.14.19",
+      "description": "Rocket.Chat for BlackBerry 10. Several servers at once, live updates, Hub notifications. Ships its own Python 3.11 and OpenSSL 3.",
+      "author": "SW7FT",
+      "barFile": "BerryRocket.bar",
+      "sizeBytes": 10145618,
+      "category": "Tools"
+    },
+    {
       "id": "com.sw7ft.samplestore",
       "name": "Berry Store",
-      "version": "1.3.71.372",
-      "description": "This store. Bars download from github.com/sw7ft/berrystore.",
+      "version": "1.3.72.373",
+      "description": "This store. Bars download from github.com/sw7ft/berrystore. AI Voice downloads from the release in that same repo.",
       "author": "SW7FT",
       "barFile": "BerryStore.bar",
-      "sizeBytes": 416572,
+      "sizeBytes": 407122,
       "category": "Tools"
     }
   ]

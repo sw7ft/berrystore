@@ -25,6 +25,10 @@ System tools, shortcuts, and device utilities.
 | App | Package | BAR file |
 | --- | --- | --- |
 | Berry VNC | `com.sw7ft.berryvnc` | `bars/BerryVNC.bar` |
+| Remote Desktop 2 | `com.sw7ft.berryrdp` | `bars/BerryRDP.bar` |
+| OpenPort | `com.sw7ft.openport` | `bars/OpenPort.bar` |
+| QNX Desktop | `com.sw7ft.qnxdesktop` | `bars/QnxDesktop.bar` |
+| Berry Store | `com.sw7ft.samplestore` | `bars/BerryStore.bar` |
 
 ## Communication
 
@@ -39,6 +43,7 @@ Camera, audio, and video apps.
 
 | App | Package | BAR file |
 | --- | --- | --- |
+| Yoto | `com.sw7ft.yotoreader` | `bars/YotoReader.bar` |
 
 ## Productivity
 
@@ -47,6 +52,7 @@ Notes, tasks, and documents.
 | App | Package | BAR file |
 | --- | --- | --- |
 | Berry Browser | `com.sw7ft.BerryShellV3` | `bars/BerryBrowserV3-3.0.2-build114.bar` |
+| Code | `com.sw7ft.berryedit` | `bars/BerryEdit.bar` |
 
 ## Games
 

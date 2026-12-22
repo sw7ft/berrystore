@@ -17,7 +17,7 @@ Every package published here is for a BlackBerry 10 device that already has that
 | [`apps.json`](apps.json) | Machine-readable catalog for the BerryStore client (raw GitHub URL). |
 | [`CATEGORIES.md`](CATEGORIES.md) | The category list for those packages. |
 
-`bars/` holds published BAR packages. The client loads `apps.json` from `https://raw.githubusercontent.com/sw7ft/berrystore/main/apps.json` and downloads from `bars/` on GitHub. The apps will be added there. The store client is already included as `BerryStore.bar`.
+`bars/` holds published BAR packages. The client loads `apps.json` from `https://raw.githubusercontent.com/sw7ft/berrystore/main/apps.json` and downloads every bar from `bars/` in this repository. The apps will be added there. The store client is already included as `BerryStore.bar`.
 
 ## Categories
 
@@ -36,7 +36,14 @@ Apps in `bars/` are filed by category in [CATEGORIES.md](CATEGORIES.md). Each ap
 
 | App | Package | BAR |
 | --- | --- | --- |
+| Berry Store | `com.sw7ft.samplestore` | `bars/BerryStore.bar` |
 | Berry VNC | `com.sw7ft.berryvnc` | `bars/BerryVNC.bar` |
-| Berry Browser | `com.sw7ft.BerryShellV3` | `bars/BerryBrowserV3-3.0.2-build114.bar` (from [chromium-for-bb10](https://github.com/sw7ft/chromium-for-bb10)) |
+| Berry Browser | `com.sw7ft.BerryShellV3` | `bars/BerryBrowserV3-3.0.2-build114.bar` |
 | QNX Desktop | `com.sw7ft.qnxdesktop` | `bars/QnxDesktop.bar` |
+| Remote Desktop 2 | `com.sw7ft.berryrdp` | `bars/BerryRDP.bar` |
+| Code | `com.sw7ft.berryedit` | `bars/BerryEdit.bar` |
+| Yoto | `com.sw7ft.yotoreader` | `bars/YotoReader.bar` |
+| OpenPort | `com.sw7ft.openport` | `bars/OpenPort.bar` |
+
+Every shelf bar is downloaded from `bars/` in this repository. If a bar is not in `bars/`, the store does not offer it.
 

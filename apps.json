@@ -10,17 +10,19 @@
       "author": "SW7FT",
       "barFile": "BerryVNC.bar",
       "sizeBytes": 55846,
-      "icon": "remote"
+      "icon": "remote",
+      "category": "Utilities"
     },
     {
       "id": "com.sw7ft.BerryShellV3",
       "name": "Berry Browser",
       "version": "3.0.2.114",
-      "description": "Chromium content_shell browser for BB10 (from chromium-for-bb10).",
+      "description": "Chromium content_shell browser for BB10.",
       "author": "SW7FT",
       "barFile": "BerryBrowserV3-3.0.2-build114.bar",
       "sizeBytes": 63060944,
-      "icon": "browser"
+      "icon": "browser",
+      "category": "Productivity"
     },
     {
       "id": "com.sw7ft.qnxdesktop",
@@ -29,7 +31,58 @@
       "description": "Windows 98 style desk. Serves the phone files on the LAN while the app is open.",
       "author": "SW7FT",
       "barFile": "QnxDesktop.bar",
-      "sizeBytes": 13267552
+      "sizeBytes": 13267552,
+      "category": "Tools"
+    },
+    {
+      "id": "com.sw7ft.berryrdp",
+      "name": "Remote Desktop 2",
+      "version": "2.0.0.3",
+      "description": "RDP client for BlackBerry 10.",
+      "author": "SW7FT",
+      "barFile": "BerryRDP.bar",
+      "sizeBytes": 3087913,
+      "category": "Tools"
+    },
+    {
+      "id": "com.sw7ft.berryedit",
+      "name": "Code",
+      "version": "1.9.13.28",
+      "description": "Code editor with language colors, folders, and tabs.",
+      "author": "SW7FT",
+      "barFile": "BerryEdit.bar",
+      "sizeBytes": 53808,
+      "category": "Productivity"
+    },
+    {
+      "id": "com.sw7ft.yotoreader",
+      "name": "Yoto",
+      "version": "1.5.5.16",
+      "description": "Play and save Yoto cards. Tap a card, then Play or Save.",
+      "author": "SW7FT",
+      "barFile": "YotoReader.bar",
+      "sizeBytes": 10746146,
+      "category": "Media"
+    },
+    {
+      "id": "com.sw7ft.openport",
+      "name": "OpenPort",
+      "version": "1.1.0.2",
+      "description": "Read-only vehicle diagnostics over OpenPort 2.0.",
+      "author": "SW7FT",
+      "barFile": "OpenPort.bar",
+      "sizeBytes": 161342,
+      "category": "Tools"
+    },
+    {
+      "id": "com.sw7ft.samplestore",
+      "name": "Berry Store",
+      "version": "1.3.71.372",
+      "description": "This store. Bars download from github.com/sw7ft/berrystore.",
+      "author": "SW7FT",
+      "barFile": "BerryStore.bar",
+      "sizeBytes": 416572,
+      "category": "Tools"
     }
   ]
 }

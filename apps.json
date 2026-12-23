@@ -187,11 +187,11 @@
     {
       "id": "com.sw7ft.samplestore",
       "name": "Berry Store",
-      "version": "1.3.72.373",
+      "version": "1.3.73.374",
       "description": "This store. Bars download from github.com/sw7ft/berrystore. AI Voice downloads from the release in that same repo.",
       "author": "SW7FT",
       "barFile": "BerryStore.bar",
-      "sizeBytes": 407122,
+      "sizeBytes": 407000,
       "category": "Tools"
     }
   ]

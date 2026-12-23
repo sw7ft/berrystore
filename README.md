@@ -25,12 +25,12 @@ Apps in `bars/` are filed by category in [CATEGORIES.md](CATEGORIES.md). Each ap
 
 ## Distribution
 
-- **Store client:** install `bars/BerryStore.bar` from this repo. Package `com.sw7ft.samplestore`, version **1.3.72.373**. Display name **Berry Store**.
+- **Store client:** install `bars/BerryStore.bar` from this repo. Package `com.sw7ft.samplestore`, version **1.3.73.374**. Display name **Berry Store**.
 - **Catalog:** `https://raw.githubusercontent.com/sw7ft/berrystore/main/apps.json`
 - **BAR downloads:** `https://raw.githubusercontent.com/sw7ft/berrystore/main/bars/`
 - **Requires:** bb10roots autoload on the device.
 - **Berry Browser** BAR is ~60 MB; install over Wi-Fi when possible.
-- **AI Voice** BAR is 316356616 bytes. GitHub rejects a git file over 100 MB, so that bar is the release asset `AIVoice.bar` on tag `aivoice-1.2.1.7` in this same repository. Store 1.3.72 downloads that release. The bar carries SmolLM2, Vosk, Pico, llama, and curl, so the app runs on the phone with no BerryCore install.
+- **AI Voice** BAR is 316356616 bytes. GitHub rejects a git file over 100 MB, so that bar is the release asset `AIVoice.bar` on tag `aivoice-1.2.1.7` in this same repository. Store 1.3.72 and later download that release. The bar carries SmolLM2, Vosk, Pico, llama, and curl, so the app runs on the phone with no BerryCore install.
 - **Legacy HTTP mirror:** copy `mirror/http-apps.json` to `http://berrystore.sw7ft.com/berrystore/apps.json` and serve `bars/` from the same tree (optional; public mirror is still on the Feb 2026 catalog until updated).
 
 ### Catalog apps (main)

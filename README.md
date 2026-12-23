@@ -56,6 +56,7 @@ Apps in `bars/` are filed by category in [CATEGORIES.md](CATEGORIES.md). Each ap
 | Comms | `com.sw7ft.comms` | `bars/Comms.bar` |
 | AI Voice | `com.sw7ft.berryai2` | release `aivoice-1.2.1.7` / `AIVoice.bar` |
 | Rocket.Chat | `com.sw7ft.berryrocket` | `bars/BerryRocket.bar` |
+| VPN | `com.sw7ft.berryvpn` | `bars/BerryVPN.bar` |
 
 Every shelf bar comes from this repository. Bars under 100 MB are in `bars/`. AI Voice is the release asset in this repository because the bar is larger than GitHub allows in `bars/`. If a bar is not in this repository, the store does not offer it.
 

@@ -44,6 +44,7 @@ Messaging, phone, and network apps.
 | --- | --- | --- |
 | Comms | `com.sw7ft.comms` | `bars/Comms.bar` |
 | Rocket.Chat | `com.sw7ft.berryrocket` | `bars/BerryRocket.bar` |
+| VPN | `com.sw7ft.berryvpn` | `bars/BerryVPN.bar` |
 
 ## Media
 

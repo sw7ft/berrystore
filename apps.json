@@ -177,11 +177,11 @@
     {
       "id": "com.sw7ft.berryrocket",
       "name": "Rocket.Chat",
-      "version": "2.1.14.19",
+      "version": "2.1.14.20",
       "description": "Rocket.Chat for BlackBerry 10. Several servers at once, live updates, Hub notifications. Ships its own Python 3.11 and OpenSSL 3.",
       "author": "SW7FT",
       "barFile": "BerryRocket.bar",
-      "sizeBytes": 10145618,
+      "sizeBytes": 10145558,
       "category": "Tools"
     },
     {

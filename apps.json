@@ -37,11 +37,11 @@
     {
       "id": "com.sw7ft.remotedesktop",
       "name": "Remote Desktop",
-      "version": "3.0.0.1",
+      "version": "3.0.0.2",
       "description": "Remote Desktop client with the current FreeRDP host, TLS 1.2, sound, and the full connection UI.",
       "author": "SW7FT",
       "barFile": "BerryRDP.bar",
-      "sizeBytes": 6029734,
+      "sizeBytes": 6002964,
       "category": "Tools"
     },
     {

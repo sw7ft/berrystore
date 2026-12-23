@@ -187,11 +187,11 @@
     {
       "id": "com.sw7ft.berryvpn",
       "name": "VPN",
-      "version": "1.2.0.4",
+      "version": "1.2.0.5",
       "description": "WireGuard VPN. Paste the client file, then Connect sends the phone through the tunnel.",
       "author": "SW7FT",
       "barFile": "BerryVPN.bar",
-      "sizeBytes": 91860,
+      "sizeBytes": 91935,
       "category": "Tools"
     },
     {
